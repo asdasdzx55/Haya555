@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>هيا خواتمي — مصممة مجوهرات وفنانة تشكيلية</title>
+  <!-- Cairo font -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Import Map (reserved for future CDN modules) -->
+  <script type="importmap">
+  {
+    "imports": {}
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ...existing content... -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav-brand" href="#hero" aria-label="الصفحة الرئيسية">هيا خواتمي</a>
+      <button class="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <ul class="nav-list">
+        <li><a href="#about">عنّي</a></li>
+        <li><a href="#education">التعليم</a></li>
+        <li><a href="#experience">الخبرات</a></li>
+        <li><a href="#skills">المهارات</a></li>
+        <li><a href="#volunteering">التطوع</a></li>
+        <li><a href="#contact">تواصل</a></li>
+        <li><button id="to-en" class="nav-lang" type="button" aria-label="Switch to English">English</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero reveal">
+      <div class="hero-content">
+        <h1 class="hero-name">هيا خواتمي</h1>
+        <p class="hero-title">مصممة مجوهرات وفنانة تشكيلية</p>
+        <p class="hero-intro">
+          أستوحي تصاميمي من الطبيعة والأماكن التاريخية، وأسعى لتحويل الإلهام إلى فن يعكس الأصالة والجمال.
+        </p>
+        <a class="btn" href="#contact">تواصل معي</a>
+      </div>
+      <div class="hero-illustration" aria-hidden="true">
+        <!-- Minimal vector motif -->
+        <svg width="180" height="120" viewBox="0 0 180 120">
+          <g fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.25">
+            <circle cx="60" cy="60" r="40" />
+            <path d="M110 20 L160 60 L110 100" />
+            <line x1="20" y1="100" x2="100" y2="20" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="section-header">
+        <span class="icon">
+          <svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm7 9v-1a7 7 0 0 0-14 0v1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h2>عنّي</h2>
+      </div>
+      <p class="lead">فنانة ومصممة مجوهرات بخلفية أكاديمية في الفنون الجميلة. أدمج الحس الجمالي بالتقنيات الحديثة وأسعى لإبداع تصاميم تعبّر عن الأصالة والجمال العصري.</p>
+    </section>
+
+    <section id="education" class="section reveal">
+      <div class="section-header">
+        <span class="icon">
+          <svg viewBox="0 0 24 24"><path d="M3 8l9-4 9 4-9 4-9-4Zm2 5v3c0 2 3.5 3 7 3s7-1 7-3v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h2>التعليم</h2>
+      </div>
+      <ul class="cards">
+        <li class="card">
+          <div class="card-line">
+            <strong>بكالوريوس فنون جميلة</strong>
+            <span class="muted">2018</span>
+          </div>
+          <div class="card-sub">جامعة حلوان – قسم التصوير الجداري</div>
+          <div class="card-detail">تقدير امتياز مع مرتبة الشرف</div>
+        </li>
+        <li class="card">
+          <div class="card-line">
+            <strong>دبلومة تصميم المجوهرات</strong>
+            <span class="muted">2019–2021</span>
+          </div>
+          <div class="card-sub">Jewelry Technology Center (JTC), Milano</div>
+          <div class="card-detail">590 ساعة تدريبية</div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience" class="section reveal">
+      <div class="section-header">
+        <span class="icon">
+          <svg viewBox="0 0 24 24"><path d="M7 7V6a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v1M4 9h16v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V9Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h2>الخبرات</h2>
+      </div>
+      <ul class="list">
+        <li class="list-item">
+          <strong>مصممة مجوهرات</strong> — <span class="muted">شركة ذهب</span>
+          <div class="small">تصميم سكيتشات ونماذج 2D/3D باستخدام Rhino</div>
+        </li>
+        <li class="list-item">
+          <strong>مدرسة فنون</strong> — <span class="muted">مركز إبداع العبور</span>
+          <div class="small">تدريس الرسم والمشاركة في المعارض الفنية</div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="section-header">
+        <span class="icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h2>المهارات</h2>
+      </div>
+      <ul class="tags">
+        <li>Jewellery Design</li>
+        <li>Rhino</li>
+        <li>Wax Carving</li>
+        <li>Stone Setting</li>
+        <li>Painting</li>
+        <li>Photography</li>
+        <li>Digital Marketing</li>
+        <li>Recycling</li>
+        <li>Teamwork</li>
+        <li>Fast Learning</li>
+      </ul>
+    </section>
+
+    <section id="volunteering" class="section reveal">
+      <div class="section-header">
+        <span class="icon">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h2>التطوع</h2>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="time">2015</span>
+          <span class="desc">رسم للأطفال في دور الأيتام ومساعدة مرضى السرطان</span>
+        </li>
+        <li>
+          <span class="time">2023</span>
+          <span class="desc">مبادرات دعم متضرري زلزال سوريا</span>
+        </li>
+        <li>
+          <span class="time">2023–2025</span>
+          <span class="desc">تطوع في Al Ihsan Association وSyria Al-Ghad Organization</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-header">
+        <span class="icon">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4V4Zm2 3h12M6 9h12M6 13h8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h2>تواصل</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><strong>البريد:</strong> <a href="mailto:haya.khawatmi94@gmail.com">haya.khawatmi94@gmail.com</a></p>
+          <p><strong>الهاتف:</strong> <a href="tel:+201011103626">(+2)01011103626</a></p>
+          <p><strong>العنوان:</strong> Golf City Compound, مدينة العبور – القاهرة</p>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" placeholder="اسمك الكامل" required />
+          </div>
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" name="email" type="email" placeholder="example@mail.com" required />
+          </div>
+          <div class="field">
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك هنا..." required></textarea>
+          </div>
+          <button class="btn" type="submit">إرسال</button>
+          <p id="form-status" class="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> هيا خواتمي</p>
+  </footer>
+
+  <script src="main.js" type="module"></script>
+  <!-- ...existing content... -->
+</body>
+</html>
